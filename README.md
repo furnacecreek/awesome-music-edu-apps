@@ -33,6 +33,7 @@ We are accepting PRs for additional apps (no sample code). Read [CONTRIBUTING.md
 ## Practice Tools
 
 - [Hanon Pro](https://furnacecreek.org/hanon/) – Hanon Pro is an app that helps improve your piano technique with repertoire and exercises modernized for the digital age. Just like health and fitness apps track your physical health over time, Hanon Pro does the same for piano practice. **macOS, iOS (iPhone, iPad)**
+- [PlayableNotes](https://playablenotes.com/library) - Slow down piano music and follow the highlighted notes as the score plays. **Web**
 
 ---
 
